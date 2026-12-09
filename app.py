@@ -63,11 +63,11 @@ def clip_score(x):
 # ==================================================================
 
 def growth_score(growth_pct):
-    """Growth = 5 + 0.28 x (g% - 8). g = ROE x retention, capped at 25%."""
+    """Growth = 5 + 0.29 x (g% - 8). g = ROE x retention, capped at 25%."""
     if not is_number(growth_pct):
         return np.nan
     growth_pct = min(growth_pct, 25)
-    return clip_score(5 + 0.28 * (growth_pct - 8))
+    return clip_score(5 + 0.29 * (growth_pct - 8))
 
 
 def risk_score(unlevered_beta):
