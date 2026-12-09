@@ -124,7 +124,7 @@ def industry_label(score):
         return "UNKNOWN"
     if score >= 6.5:
         return "DESIRABLE"
-    if score < 4.5:
+    if score < 4:
         return "UNDESIRABLE"
     return "NEUTRAL"
 
@@ -135,7 +135,7 @@ def score_word(score):
         return "N/A"
     if score >= 6.5:
         return "High"
-    if score < 4.5:
+    if score < 4:
         return "Low"
     return "Medium"
 
