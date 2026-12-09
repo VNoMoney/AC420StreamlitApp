@@ -36,7 +36,3 @@
 
 14. Streamlit Inc. (2026). *Streamlit* [Software]. https://streamlit.io
 15. Plotly Technologies Inc. (2026). *Plotly Python graphing library* [Software]. https://plotly.com/python/
-
-### Add your own
-
-- [Author, A. (Year). *Title*. Publisher. URL]
