@@ -40,7 +40,7 @@ Negative or missing multiples are skipped and shown as N/A. Chart ranges use the
 - Growth = 5 + 0.28 × (g% − 8), with g = ROE × retention from Damodaran, capped at 25%.
 - Risk = 5 − 6 × (unlevered beta − 1). A higher score means lower risk.
 - Profitability = 0.7 × L + 0.3 × T, with L = 5 + 0.125 × (peer median gross margin % − 35) and T = 5 + 1.0 × (change in peer median gross margin, latest year vs 3 years earlier, in pp). Financial-sector companies use operating margin instead.
-- Composite = 40% Growth + 35% Profitability + 25% Risk. ≥ 6.5 is *desirable*; < 4 is *undesirable*; otherwise *neutral*.
+- Composite = 40% Growth + 35% Profitability + 25% Risk. ≥ 6.5 is *desirable*; < 4.5 is *undesirable*; otherwise *neutral*.
 
 ### Assumptions
 
