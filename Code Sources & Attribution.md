@@ -1,5 +1,3 @@
-*Template: references are prefilled in APA style. Check access dates and editions, and add any sources you use for Step 5.*
-
 ### Data sources
 
 1. Damodaran, A. (2026). *Fundamental growth rate in equity income by industry (US)* [Data set]. NYU Stern School of Business. https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datacurrent.html
@@ -36,3 +34,4 @@
 
 14. Streamlit Inc. (2026). *Streamlit* [Software]. https://streamlit.io
 15. Plotly Technologies Inc. (2026). *Plotly Python graphing library* [Software]. https://plotly.com/python/
+16. LLM Code Generation (Claude): Used for vibe coding assistant, debugging, source finding, and scaffolding multi-tab layout.
