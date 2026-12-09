@@ -58,7 +58,3 @@ Negative or missing multiples are skipped and shown as N/A. Chart ranges use the
 - The 35% gross margin baseline was set for gross margins; for financials, operating margins are compared against the same baseline.
 - Banks and insurers have little meaningful FCF or EBITDA, so their fair value often relies on P/E, P/B and PEG only.
 - This is an educational tool, not investment advice.
-
-### Future work
-
-- [Your notes here]
