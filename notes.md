@@ -10,7 +10,6 @@ This app estimates whether a stock is overpriced or underpriced, and whether it 
 2. **Stock valuation metrics**: DCF, PEG, and peer-median P/E, EV/EBITDA, P/S and Book-to-Market.
 3. **Fair value**: blend the DCF and the peer-implied prices into one fair value and a mispricing %.
 4. **Valuation graph**: a football field chart of every method's range against the market price.
-5. **[Step 5 — to be written.]**
 
 ### Methodology
 
