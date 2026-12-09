@@ -1,0 +1,6 @@
+streamlit>=1.50
+yfinance>=1.8.0
+pandas>=2.0
+numpy>=1.26
+plotly>=5.20
+openpyxl>=3.1
