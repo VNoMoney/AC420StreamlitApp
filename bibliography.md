@@ -8,7 +8,7 @@
    — Average levered and unlevered industry betas.
 3. Damodaran, A. (2026). *Industry classification of companies* [Data set]. NYU Stern School of Business. https://pages.stern.nyu.edu/~adamodar/New_Home_Page/data.html
    — Company-to-industry mapping (combined into `data/INDUSTRY AND COMPANY COMBINED.xlsx`).
-4. Aroussi, R. (2026). *yfinance* (Version X.X) [Python library]. https://github.com/ranaroussi/yfinance
+4. Aroussi, R. (2026). *yfinance* [Python library]. https://github.com/ranaroussi/yfinance
    — Prices, financial statements, analyst growth estimates, valuation multiples and industry top companies, retrieved from Yahoo Finance.
 5. Yahoo Finance. (2026). *CBOE Interest Rate 10 Year T No (^TNX)*. Retrieved [date], from https://finance.yahoo.com/quote/%5ETNX/
    — Risk-free rate proxy.
